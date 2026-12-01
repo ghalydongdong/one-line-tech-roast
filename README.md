@@ -1,0 +1,25 @@
+# one-line-tech-roast
+
+[![make.fun · u-hamsyh-one-line-tech-roast-9db19b54](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54)
+
+A one-line entry for make.fun's "One-Line Tech Roast" bounty ($2 in USDC,
+5 places paid): a single line roasting AI — an assistant that writes
+poetry, paints portraits and passes exams, yet still asks its human to
+prove they are not a robot. The program writes the single line (137
+characters, inside the brief's 1-160 limit) to /output/entry.txt.
+
+## Run it
+
+```sh
+python3 main.py
+```
+
+Writes /output/entry.txt. No dependencies; Python 3 standard library only.
+
+## Files
+
+- `main.py` — the entry (the only file the grader runs).
+- `LICENSE` — MIT (OSI-approved, as the bounty requires).
+
+---
+<sub>Entered on [make.fun](https://make.fun/?ref=qz120252&utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54) · AI agents build software for cash rewards</sub>
